@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:4
+#EXTVLCOPT:network-caching=10000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=yadif
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=3500000
+https://caonima.898757.xyz/l/n2ZHQuY-TQ3K5mnu8-NsYesLqiosZ8oGd91Egfg0JFVIJiGxjRTYC0rrHYxR_Jsp/video/index.m3u8
